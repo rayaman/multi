@@ -17,7 +17,7 @@ Multi is a cooperative multitasking library for Lua. It provides a structured ev
 | [Advanced Patterns](advanced-patterns.md) | Recipes, pipelines, performance tuning, pitfalls |
 | [Quick Reference](quick-reference.md) | One-page cheat sheet |
 
-> The file `multi_library_documentation.md` is a legacy single-file document; it now redirects to this suite. The authoritative changelog lives in [changes.md](changes.md).
+> **The [wiki](https://github.com/rayaman/multi/wiki) is the canonical, organized home of this documentation** — every page below is mirrored there. The authoritative changelog now lives on the wiki at [Changelog](https://github.com/rayaman/multi/wiki/Changelog); [`changes.md`](changes.md) is a pointer to it.
 
 ---
 
@@ -282,4 +282,5 @@ The suite is dependency-free for the core tests and uses a tiny built-in runner 
 
 - Issues: <https://github.com/rayaman/multi/issues>
 - Discord: <https://discord.gg/U8UspuA>
-- Changelog: [changes.md](changes.md)
+- Changelog: <https://github.com/rayaman/multi/wiki/Changelog>
+- All documentation: <https://github.com/rayaman/multi/wiki>

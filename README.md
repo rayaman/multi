@@ -1,10 +1,10 @@
-# Multi Version: 16.3.0 - 
+# Multi Version: 16.3.0 -
 **Key Changes**
 - Fixed connection multiplying
 - Optimizing the library
 - Updated task management support
 
-Refer to the [Change Log](https://github.com/rayaman/multi/blob/master/docs/changes.md) for more infromation
+Refer to the [Change Log](https://github.com/rayaman/multi/wiki/Changelog) for more information
 
 Found an issue? Please [submit it](https://github.com/rayaman/multi/issues) and someone will look into it!
 
@@ -51,8 +51,21 @@ Planned features/TODO
 - [x] ~~Create test suite (In progress, mostly done)~~
 - [ ] Network Parallelism rework
 
-Usage: [Check out the documentation for more info](https://github.com/rayaman/multi/blob/master/docs/Documentation.md)
+Usage: [Check out the wiki for the full documentation](https://github.com/rayaman/multi/wiki)
 -----
+
+The wiki is the canonical documentation: [Getting Started](https://github.com/rayaman/multi/wiki/Getting-Started) ·
+[Core Concepts](https://github.com/rayaman/multi/wiki/Core-Concepts) ·
+[Actors](https://github.com/rayaman/multi/wiki/Actors) ·
+[Connections](https://github.com/rayaman/multi/wiki/Connections) ·
+[Threading](https://github.com/rayaman/multi/wiki/Threading) ·
+[Processors and Services](https://github.com/rayaman/multi/wiki/Processors-and-Services) ·
+[System Threading](https://github.com/rayaman/multi/wiki/System-Threading) ·
+[Priority System](https://github.com/rayaman/multi/wiki/Priority-System) ·
+[Quick Reference](https://github.com/rayaman/multi/wiki/Quick-Reference) ·
+[Changelog](https://github.com/rayaman/multi/wiki/Changelog)
+
+A copy of the reference docs also lives in [`docs/`](docs/Documentation.md).
 
 You can run tests in 2 ways:
 ```
