@@ -10,12 +10,9 @@ Found an issue? Please [submit it](https://github.com/rayaman/multi/issues) and 
 
 My multitasking library for lua. It is a pure lua binding, with exceptions of the integrations.
 
-</br>
-
 Progress is being made in [v16.3.0](https://github.com/rayaman/multi/tree/v16.3.0)
----
 
-</br>
+---
 
 INSTALLING
 ----------
@@ -25,8 +22,8 @@ Link to optional dependencies:
 - [chronos](https://github.com/ldrumm/chronos) `luarocks install chronos`
 
 - [love2d](https://love2d.org/)
-	
-   When using love2d add multi:uManager() or any processor to love.update()
+
+   When using love2d add `multi:uManager()` or any processor to `love.update()`
 
    ```lua
    function love.update(dt)
@@ -34,7 +31,8 @@ Link to optional dependencies:
    end
    ```
 
-To install copy the multi folder into your environment and you are good to go</br>
+To install copy the multi folder into your environment and you are good to go.
+
 If you want to use the system threads, then you'll need to install lanes or love2d game engine!
 
 ```
@@ -43,8 +41,9 @@ luarocks install multi
 
 Discord
 -------
-Have a question or need realtime assistance? Feel free to join the discord!</br>
-https://discord.gg/U8UspuA
+Have a question or need realtime assistance? Feel free to join the discord!
+
+<https://discord.gg/U8UspuA>
 
 Planned features/TODO
 ---------------------
