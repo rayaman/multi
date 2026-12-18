@@ -1,21 +1,18 @@
-# Multi Version: 16.1.0 - The Flow State
+# Multi Version: 16.3.0 -
 **Key Changes**
-- Updated Processors to have more controlled over scheduled processes
-- Forwarding connections
-- New Timeout handling
+- Fixed connection multiplying
+- Optimizing the library
+- Updated task management support
 
-Refer to the [Change Log](https://github.com/rayaman/multi/blob/master/docs/changes.md) for more infromation
+Refer to the [Change Log](https://github.com/rayaman/multi/wiki/Changelog) for more information
 
 Found an issue? Please [submit it](https://github.com/rayaman/multi/issues) and someone will look into it!
 
 My multitasking library for lua. It is a pure lua binding, with exceptions of the integrations.
 
-</br>
+Progress is being made in [v16.3.0](https://github.com/rayaman/multi/tree/v16.3.0)
 
-Progress is being made in [v16.2.0](https://github.com/rayaman/multi/tree/v16.2.0)
 ---
-
-</br>
 
 INSTALLING
 ----------
@@ -25,8 +22,8 @@ Link to optional dependencies:
 - [chronos](https://github.com/ldrumm/chronos) `luarocks install chronos`
 
 - [love2d](https://love2d.org/)
-	
-   When using love2d add multi:uManager() or any processor to love.update()
+
+   When using love2d add `multi:uManager()` or any processor to `love.update()`
 
    ```lua
    function love.update(dt)
@@ -34,7 +31,8 @@ Link to optional dependencies:
    end
    ```
 
-To install copy the multi folder into your environment and you are good to go</br>
+To install copy the multi folder into your environment and you are good to go.
+
 If you want to use the system threads, then you'll need to install lanes or love2d game engine!
 
 ```
@@ -43,16 +41,30 @@ luarocks install multi
 
 Discord
 -------
-Have a question or need realtime assistance? Feel free to join the discord!</br>
-https://discord.gg/U8UspuA
+Have a question or need realtime assistance? Feel free to join the discord!
+
+<https://discord.gg/U8UspuA>
 
 Planned features/TODO
 ---------------------
 - [x] ~~Create test suite (In progress, mostly done)~~
 - [ ] Network Parallelism rework
 
-Usage: [Check out the documentation for more info](https://github.com/rayaman/multi/blob/master/docs/Documentation.md)
+Usage: [Check out the wiki for the full documentation](https://github.com/rayaman/multi/wiki)
 -----
+
+The wiki is the canonical documentation: [Getting Started](https://github.com/rayaman/multi/wiki/Getting-Started) ·
+[Core Concepts](https://github.com/rayaman/multi/wiki/Core-Concepts) ·
+[Actors](https://github.com/rayaman/multi/wiki/Actors) ·
+[Connections](https://github.com/rayaman/multi/wiki/Connections) ·
+[Threading](https://github.com/rayaman/multi/wiki/Threading) ·
+[Processors and Services](https://github.com/rayaman/multi/wiki/Processors-and-Services) ·
+[System Threading](https://github.com/rayaman/multi/wiki/System-Threading) ·
+[Priority System](https://github.com/rayaman/multi/wiki/Priority-System) ·
+[Quick Reference](https://github.com/rayaman/multi/wiki/Quick-Reference) ·
+[Changelog](https://github.com/rayaman/multi/wiki/Changelog)
+
+A copy of the reference docs also lives in [`docs/`](docs/Documentation.md).
 
 You can run tests in 2 ways:
 ```
